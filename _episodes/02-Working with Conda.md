@@ -85,10 +85,9 @@ Following is the brief steps (3) to (5) to create the env and install Pytorch af
 
 ```bash
 $ module purge
-$ module load conda gcc/11 cuda/11 cudnn
-$ conda create --prefix ~/pytorch_2.5.1 pip --y
-$ conda activate ~/pytorch_2.5.1
-$ conda install pytorch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1  pytorch-cuda=11.8 -c pytorch -c nvidia
+$ conda create --prefix ~/pytorch_27 python=3.12 pip --y
+$ conda activate ~/pytorch_27
+$ python -m pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1   --index-url https://download.pytorch.org/whl/cu126
 $ python
 >>> import torch 
 >>> torch.cuda.is_available()
