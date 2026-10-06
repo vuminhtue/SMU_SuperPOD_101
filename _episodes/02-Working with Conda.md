@@ -94,6 +94,9 @@ $ python
 True
 >>> torch.cuda.device_count()
 1
+
+$ pip install ipykernel
+$ python3 -m ipykernel install --user --name pytorch_27 --display-name Pytorch_27
 ```
 
 
