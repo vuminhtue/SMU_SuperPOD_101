@@ -39,9 +39,9 @@ $ srun -A tuev_oitrts_workshop_0001 -N1 -G1 -c10 --mem=64G --time=12:00:00 --pty
 ### (2) Load cuda and cudnn module for GPU support
 
 ```bash
-$ module load conda gcc/13
+$ module load miniforge gcc/13
 $ module load cuda/12
-$ module load cudnn/8
+$ module load cudnn
 ```
 
 ### (3) Create Tensorflow environment with your prefered version of python, here let's use TF 2.17 with python 3.10
